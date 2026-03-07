@@ -27,10 +27,10 @@ ATS Resume Tailor closes the gap between your experience and the job description
 
 ## Quick Start
 
-### One-command install
+### One-Command Install (macOS/Linux)
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/nishilbhave/ats-resume-tailor/main/install.sh)
+curl -fsSL https://raw.githubusercontent.com/nishilbhave/ats-resume-tailor/main/install.sh | bash
 ```
 
 ### Or clone and install
@@ -236,12 +236,13 @@ ats-resume-tailor/
 ## Uninstall
 
 ```bash
-# From the cloned repo
 ./uninstall.sh
+```
 
-# Or manually
-rm -rf ~/.claude/skills/resume-tailor
-rm -f ~/.claude/agents/resume-*.md
+Or manually:
+
+```bash
+rm -rf ~/.claude/skills/resume-tailor ~/.claude/agents/resume-*.md
 ```
 
 ---
