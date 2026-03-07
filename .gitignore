@@ -1,0 +1,10 @@
+.DS_Store
+*.pyc
+__pycache__/
+.env
+parsed.json
+*.json
+!package.json
+!tsconfig.json
+.vscode/
+.idea/
